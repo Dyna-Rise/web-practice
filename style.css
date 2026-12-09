@@ -46,18 +46,18 @@ h2{
 }
 
 .header-inner{
-    max-width: 960px;
-    margin: 0 auto;
+    max-width: 960px; /*最大でも960pxまでしか広がらないように*/
+    margin: 0 auto; /*上下0 左右autoにすることで勝手に左右に配置*/
     padding: 12px 24px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    display: flex; /*子供の要素を強制的に横並びにする*/
+    justify-content: space-between; /*flexの時の横の配置*/
+    align-items: center;/*flextの時の縦の配置*/
 }
 
 .logo{
     display: flex;
     align-items: center;
-    gap:8px;
+    gap:8px; /*flexで並ばせた要素の隙間の幅*/
     color: #ffffff;
     font-size: 20px;
     font-weight: bold;
@@ -65,15 +65,15 @@ h2{
 }
 
 .logo img{
-    width: 36px;
+    width: 36px; /*幅*/
 }
 
 .nav{
-    display: flex;
+    display: flex; /*li要素を横並びにする*/
     gap:24px;
     margin: 0;
     padding: 0;
-    list-style: none;
+    list-style: none; /*リスト独特のマークを無効*/
 }
 
 .nav a{
@@ -135,9 +135,10 @@ h2{
 }
 
 .card{
-    flex:1;
+    flex:1; /*並びの幅の比率*/
     padding: 24px;
     background-color: #ffffff;
+    /*指定した方向の枠線：太さ 線種 色 ※順不同*/
     border-top: 4px solid #ff7a45;
     border-radius: 12px;
     text-align: center;
