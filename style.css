@@ -5,36 +5,39 @@
 /* セレクタ */
 *{
     /* プロパティ:値; */
-    box-sizing:border-box;
+    box-sizing:border-box; /* 余白計算の調整 */
 }
 
 body{
     /* 外余白 */
-    margin: 0;
+    margin: 0; /*上下左右*/
     /* 書体  */
     font-family: sans-serif;
     /* 文字色 */
-    color: #333333;
+    color: dimgray;/*色名*/
+    color: rgb(51,51,51);/*RGB値 赤50緑50青50 0～255*/
+    color: #335544; /*カラーコード赤33緑55青44 00～ff 16進数*/
+    color: #354; /*33→3 ゾロ目は一けたに省略可 ただしRGB全部ゾロ目の時のみ
     /* 行間 */
     line-height: 1.8;
 }
 
 h2{
-    margin: 0 0 24px;
+    margin: 0 0 24px; /*上、下、左右*/
     color: #173a40;
-    font-size: 28px;
-    text-align: center;
+    font-size: 28px; /*文字の大きさ 16pxが基準*/
+    text-align: center; /*文字の位置揃え*/
 }
 
 /* ボタン */
 .btn{
     display: inline-block;
-    padding: 12px 32px;
-    background-color: #ff7a45;
+    padding: 12px 32px; /*内側の余白 上下 左右*/
+    background-color: #ff7a45; /*背景色*/
     color: #ffffff;
-    font-weight: bold;
-    text-decoration: none;
-    border-radius: 30px;
+    font-weight: bold; /*文字の太さ*/
+    text-decoration: none; /*aタグの初期デザインの下線を消す*/
+    border-radius: 30px; /*角の丸み*/
 }
 
 /* ヘッダー */
